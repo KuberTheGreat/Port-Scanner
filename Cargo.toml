@@ -1,0 +1,9 @@
+[package]
+name = "port-scanner"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = "4.5.42"
+futures = "0.3.31"
+tokio = "1.47.0"
